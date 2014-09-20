@@ -2,10 +2,15 @@
 
 **Süsteemi kasutajad:** 
 1. Ettekandja, 
+
 2. Vahetuse vanemad (saab algseisu ja lõppseisu fikseerida),
+
 3. Restoranijuhatajad,
+
 4. Ettevõtte juhtkond,
+
 5. Laotöötajad.
+
 
 **Intervjuude protokollid**
 
