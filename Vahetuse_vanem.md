@@ -80,7 +80,7 @@ _**20. Kas müüte sama toodet erinevates kogustes?**_
 
 Jah, kuid neid loetakse kui erinevaid tooteid.
 
-_**21. Kas süsteem peab toetama näiteks ka traditsioonilisi ühikuid nagu pint ja klaas?**_
+_**21. Kas süsteem peab toetama näiteks ka traditsioonilisi ühikuid nagu pint?**_
 
 Jah
 
