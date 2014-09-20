@@ -1,4 +1,5 @@
 #  Rühm 1
+_(Erik Räni, Sander Sats, Raul-Martin Rebane, Dmitri Tšumak)_
 
 # Assignments (Kodutööd)
 * [**Lab1 (Kodutöö nr 1: Nõuete kogumine** `09.09 - 22.09`)](https://github.com/liivur/Ryhm1/wiki/Assignment-1)
