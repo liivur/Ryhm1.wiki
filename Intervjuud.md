@@ -21,13 +21,13 @@ Sisestan tellimuse. Kuna õllerestoranid pakuvad kindlasti ka toitu, siis söög
 
 _**5. Mis hetkel info kööki läheb?**_
 
-Arvel on nupp, mida vajutades info väljastatakse. Seda saab mitu korda vajutada, kui arvesse tooteid juurde tuleb. Uuel vajutamisel väljastatakse ainult need tooted, mis on lisatud peale eelmist väljastamist.
+Tellimusel on nupp, mida vajutades info väljastatakse. Seda saab mitu korda vajutada, kui tellimusse tooteid juurde tuleb. Uuel vajutamisel väljastatakse ainult need tooted, mis on lisatud peale eelmist väljastamist.
 
 **_6. Mida tähendab tellimuse sisestamine?_**
 
 Lisan tellimussüsteemi tabelisse uue tellimuse ning panen soovitud tooted sinna nimekirja.
 
-**7. Kas toote sisestamiseks oleks mugav, kui toote nime alguse kirjutamisel juba süsteem pakuks välja nime algusele vastavaid tooteid?**
+_**7. Kas toote sisestamiseks oleks mugav, kui toote nime alguse kirjutamisel juba süsteem pakuks välja nime algusele vastavaid tooteid?**_
 
 Jah.
 
@@ -35,40 +35,70 @@ _**8. Kui kiiresti peaks tooteotsing vaste leidma?**_
 
 5 sekundiga võiks leida.
 
-**9. Kas tellimuse eest tuleks maksta kohe või võiks tellimus lahti jätta?**
+_**9. Kas tellimuse eest tuleks maksta kohe või võiks tellimus lahti jätta?**_
 
 Loomulikult võiks tellimuse lahti jätta.
 
-6. Kas lahtine tellimus peaks olema piiratud mingi summaga?
-Püsiklientidel ning krediitkaardi kasutajatel on piiramatu limiit, ülejäänutel aga on limiidiks 150 eurot. 
-7. Milliseid krediitkaarte Te vastu võtate oma praeguse süsteemiga?
+_**10. Kas lahtine tellimus peaks olema piiratud mingi summaga?**_
+
+Püsiklientidel ning krediitkaardi kasutajatel võib olla piiramatu limiit, ülejäänutel aga võiks olla limiidiks 150 eurot.
+ 
+_**11. Milliseid krediitkaarte Te vastu võtate oma praeguse süsteemiga?**_
+
 MasterCard ja Visa. Inimestel ongi põhiliselt need krediitkaardid.
-8. Kas kaardimakse puhul peab saama jootraha jätta?
-Võiks küll, kassasüsteemi läheb see maksena kirja. Jootraha lisandub arvele.
-9. Kas tellimust peaks saama hiljem eraldi tellimusteks jagada?
-Saab küll, valides tellimuste vahel tellimuste tabelist.
-10. Kas eraldi tellimusi peaks saama hiljem üheks tellimuseks kokku võtta?
-Ei saa.
-11. Kas ettekandja peaks saama tasumata tellimust teisele ettekandjale üle anda?
+
+_**12. Kas kaardimakse puhul peaks saama jootraha jätta?**_
+
+Võiks küll, kassasüsteemi läheks see maksena kirja. Jootraha lisanduks arvele.
+
+_**13. Kas tellimust peaks saama hiljem eraldi tellimusteks jagada?**_
+
+Peaks küll, valides tellimuste vahel süsteemis olevast tellimuste tabelist.
+
+_**14. Kas eraldi tellimusi peaks saama hiljem üheks tellimuseks kokku võtta?**_
+
+Ei.
+
+_**15. Kas ettekandja peaks saama tasumata tellimust teisele ettekandjale üle anda?**_
+
 Ei, üks tellimus pannakse kinni ning esitakse selle eest arve. Seejärel tehakse teine tellimus uue ettekandja poolt.
-12. Kes lahendab klientide pretensioone?
+
+_**16. Kes lahendab klientide pretensioone?**_
+
 Vahetuse vanem lahendab neid.
-13. Mis juhtub, kui klient lahkub arvet tasumata?
-Krediitkaardi puhul probleeme ei teki, muudel juhtudel sisestatakse arve olekuks „tasumata“., mille vahetuse vanem kinnitab. Ettekandja kirjutab juhtunust raporti.
-14. Millised soodustused Teie restoranis kehtivad?
-Soodustusi saavad püsikliendid  5% ja pakume ka päevasoodustusi ning mõnesid hooajasoodustusi.
-15. Kas praeguse süsteemiga kinkekaartidega on võimalik maksta?
+
+**_17. Mis juhtub, kui klient lahkub arvet tasumata?_**
+
+Krediitkaardi puhul probleeme ei teki, muudel juhtudel sisestatakse arve olekuks „tasumata“, mille vahetuse vanem kinnitab. Ettekandja kirjutab juhtunust raporti.
+
+_**18. Millised soodustused Teie restoranis kehtivad?**_
+
+Soodustusi saavad püsikliendid  5% ja pakume ka päevasoodustusi ning hooajasoodustusi.
+
+_**19. Kas praeguse süsteemiga kinkekaartidega on võimalik maksta?**_
+
 Ei
-15.1. Kuidas püsikliendiks saab?
-Ettekandjad vormistavad POS-süsteemis püsikliente ning väljastame kliendikaardi.
-16. Kas selle eest peab maksma?
+
+_**20. Kuidas püsikliendiks peaks saama?**_
+
+Ettekandjad vormistaksid POS-süsteemis püsikliente ning väljastaks kliendikaardi.
+
+_**21. Kas selle eest peab maksma?**_
+
 Jah, 5 eurot.
-17. Kas püsikliendiks olemine on tähtajaline?
-Kui aasta aega pole kaarti kasutatud, siis püsikliendi staatus kaob.
-18. Mis infot vormistamiseks vajate?
+
+_**22. Kas püsikliendiks olemine peaks olema tähtajaline?**_
+
+Kui aasta aega pole kaarti kasutatud, siis püsikliendi staatus peab kaduma.
+
+_**23. Mis infot vormistamiseks vajate?**_
+
 Nimi, e-mail, isikukood, aadress, krediitkaardi number (kui on olemas).
-19. Kas püsiklientide varasemaid tellimusi peaks olema võimalik süsteemist näha?
+
+_**24. Kas püsiklientide varasemaid tellimusi peaks olema võimalik süsteemist näha?**_
+
 Jah, see võimaldab meil klientidele soovitusi anda
+
 20. Kellel peab olema õigusi soodustusi määrata ja muuta?
 Päevasoodustused määrab vahetuse vanem ja ülejäänud kampaaniasoodustuste infot ma ei tea.
 21. Kuidas peab käima arve tasumine?
