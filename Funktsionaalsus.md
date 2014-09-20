@@ -121,17 +121,30 @@
 
 8. Restoranijuhataja peab saama ettevõtte juhtkonnale restorani finantsaruandeid saata.
 
-9. Süsteemi kasutajaliidese keelt peab saama valida.
+9. Süsteemi kasutajaliidese keelt peab kasutaja saama valida.
+
 10. Ettevõtte juhtkond peab saama toodetele hindasid määrata.
+
 11. Ettevõtte juhtkond peab saama iga riigi jaoks igale tootele eri hinna määrata.
+
 12. Ettevõtte juhtkond peab saama iga riigi jaoks erinevaid makse määrata.
+
 13. Ettevõtte juhtkond peab saama lisada ja kustutada ettevõtte juhtkonna liikmeid, restoranide juhataid ja laotöötajaid.
+
 14. Restoranijuhataja ei tohi ligi pääseda teiste restoranide andmetele.
+
 15. Süsteem peab kõiki salvestatud andmeid säilitama 1,5 aastat.
-16. Süsteemi kampaania lisamisel peab saama valida, kas see on globaalne või riigisisene.
+
+16. Süsteemi sooduskampaania lisamisel peab saama valida, kas see on globaalne või riigisisene.
+
 17. Laotöötajad ja juhtkonna liikmed peavad saama lattu tooteid lisada.
+
 18. Laotöötajad peavad saama kesklaos olevate toodete koguseid muuta.
+
 19. Vahetuse vanemate ja ettekandjate kontod lähevad lukku, kui see konto pole süsteemis ühe minuti jooksul midagi teinud.
+
 20. Lukus kontot peab saama avada parooli uuesti sisestades.
-21. Erinevatele riikidele peab saama määrata erinevaid tellimuse limiite.
+
+21. Erinevate riikide restoranidele peab saama määrata erinevaid tellimuse limiite.
+
 22. Kampaaniapakkumisi peab saama saata erinevatele kriteeriumitele vastavatele püsiklientidele.
