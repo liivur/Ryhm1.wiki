@@ -1,11 +1,21 @@
-1. Kas vahetuse vanem peaks saama töötada ka ettekandja rollis?
-Võib küll. Miks mitte?
-2. Mille poolest siis erineb Teie töö ettekandja omast?
+## 2. Vahetuse vanem
+
+_**1. Kas vahetuse vanem peaks saama töötada ka ettekandja rollis?**_
+
+Peaks küll. 
+
+_**2. Mille poolest erineb Teie töö ettekandja omast?**_
+
 Vahetuse vanem peab fikseerima iga töötaja tulekul/minekul kassa alg-/ lõppseisu.
-3. Kuidas käib vahetuse fikseerimine?
+
+_**3. Kuidas käib vahetuse fikseerimine?**_
+
 Ettekandjate töö alguses ning lõpus kontrollin, et arved ning makstud raha oleksid omavahel kooskõlas.
-4. Kuidas annate süsteemile märku, et kassaseis on korras?
-Vahetuse vanem sisestab ülemparooli.
+
+_**4. Kuidas peaks andma süsteemile märku, et kassaseis on korras?**_
+
+Vahetuse vanemana sisestaks ülemparooli.
+
 5. Ka peaks olema võimalus, et esineb eriolukordi, kus kassaseisu ei fikseerita?
 Ei, see on rangelt keelatud.
 6. Mis tagab selle, et ettekandja ei saaks tööd alustada, kui kassaseis on fikseerimata?
