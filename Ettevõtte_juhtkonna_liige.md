@@ -1,4 +1,4 @@
-## Ettevõtte juhtkonna liige
+## 4. Ettevõtte juhtkonna liige
 
 _**1. Kas süsteem peab võimaldama eraldi riikides/restoranides eraldi logosid näiteks tšekkidel?**_
 
