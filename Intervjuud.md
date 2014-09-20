@@ -3,3 +3,6 @@ _Simuleerisime intervjuusid nelja kasutajarolliga: ettekandja, vahetuse vanema, 
 
 * [**Ettekandja**](https://github.com/liivur/Ryhm1/wiki/Ettekandja)
 * [**Vahetuse vanem**](https://github.com/liivur/Ryhm1/wiki/Vahetuse_vanem)
+* [**Restoranijuhataja**](https://github.com/liivur/Ryhm1/wiki/Restoranijuhataja)
+* [**Ettevõtte juhtkonna liige**](https://github.com/liivur/Ryhm1/wiki/Ettevõtte_juhtkonna_liige)
+
