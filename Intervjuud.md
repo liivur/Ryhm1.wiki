@@ -99,10 +99,15 @@ _**24. Kas püsiklientide varasemaid tellimusi peaks olema võimalik süsteemist
 
 Jah, see võimaldab meil klientidele soovitusi anda
 
-20. Kellel peab olema õigusi soodustusi määrata ja muuta?
-Päevasoodustused määrab vahetuse vanem ja ülejäänud kampaaniasoodustuste infot ma ei tea.
-21. Kuidas peab käima arve tasumine?
-Kaardimaksete puhul loeb süsteem ise arve makstuks, aga sularaha puhul peab ise ettekandja arve makstuks märkima.
-22. Milline ettekandja vahetuse lõpp?
+**_25. Kellel peab olema õigusi soodustusi määrata ja muuta?_**
+
+Päevasoodustused määrab vahetuse vanem ja ülejäänud kampaaniasoodustuste infot ma ei tea pakkuda.
+
+**_26. Kuidas peab käima arve tasumine?_**
+
+Kaardimaksete puhul loeb süsteem ise arve makstuks, aga sularaha puhul peab ettekandja arve makstuks märkima.
+
+_**27. Milline ettekandja vahetuse lõpp?**_
+
 Panen enda teenindatud arved kinni, login välja. Vahetuse vanem kinnitab kassa oleva raha seisu õigsuse.
 
