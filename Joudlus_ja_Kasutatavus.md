@@ -17,9 +17,9 @@
 
 1. Süsteemi kasutamine puutetundlikul seadmel peaks kogenud kasutajal võtma maksimaalselt 2 korda rohkem aega, kui sama tegevus hiire ja klaviatuuriga.
 
-2. Uus kasutaja peaks olema võimeline tellimuse looma, lõpetama ja arve tasumise läbi viima pärast 30-minutilist juhendamist.
+2. Uus kasutaja peaks olema võimeline tellimuse loomise, tellimuse lõpetamise ja arve tasumise läbi viima pärast 30-minutilist juhendamist.
 
-3. Kui mingit operatsiooni ei saa läbi viia, siis peab süsteem selgelt kuvama vastava sisulise teate.
+3. Kui mingit operatsiooni ei saa süsteemis teostada, siis peab süsteem kuvama vastavasisulise veateate.
 
 4. Süsteem teavitab kasutajat juhul, kui tellimusse üritatakse lisada toodet, mis on kas otsa saamas või otsas.
 
