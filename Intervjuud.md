@@ -1,0 +1,2 @@
+# Intervjuude protokollid
+_Simuleerisime intervjuusid nelja kasutajarolliga: ettekandja, vahetuse vanema, restoranijuhataja ning ettevõtte juhtkonna liikmega. Igas intervjuus on vähemalt 20 küsimust ja vastust._
