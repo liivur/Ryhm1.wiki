@@ -1,4 +1,4 @@
-# Lab 1/Requirements Gathering
+# Lab 1-Requirements Gathering
 #Praktikum 1 - Nõuete kogumine
 
 **Süsteemi kasutajad:** 
