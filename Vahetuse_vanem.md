@@ -14,7 +14,7 @@ Ettekandjate töö alguses ning lõpus kontrollin, et arved ning makstud raha ol
 
 _**4. Kuidas peaks andma süsteemile märku, et kassaseis on korras?**_
 
-Vahetuse vanemana sisestaks ülemparooli.
+Vahetuse vanemana sisestaksin ülemparooli.
 
 _**5. Ka peaks olema võimalus, et esineb eriolukordi, kus kassaseisu ei fikseerita?**_
 
