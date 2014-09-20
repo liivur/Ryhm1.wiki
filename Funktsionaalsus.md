@@ -4,7 +4,7 @@
 
 1. Kõik kasutajad peavad saama süsteemis sisse ja välja logida.
 
-2. Ettekandja peab saama tellimust sisestada POS-süsteemi.
+2. Ettekandja peab saama tellimust sisestada süsteemi.
 
 3. Ettekandja peab saama tellimust köögiseadmesse/baariletti saata.
 
@@ -31,55 +31,96 @@
 14. Vahetuse vanem peab kinnitama kõik tasumata arved.
 
 15. Süsteem peab toetama MasterCard’i ja Visa’t makseviisidena.
+
 16. Süsteem peab võimaldama jootraha jätmist ka kaardimaksete puhul.
+
 17. Süsteem peab võimaldama kliendipõhiseid soodustusi.
+
 18. Süsteem peab võimaldama tootepõhiseid soodustusi.
+
 19. Süsteem peab võimaldama püsiklientide registreerimist.
+
 20. Süsteem peab võimaldama püsiklientide tuvastamist kliendikaarti järgi.
+
 21. Süsteem peab jälgima kliendikaartide aegumist.
+
 22. Süsteem peab võimaldama püsikliendi ostuajaloo kuvamist.
+
 23. Vahetuse vanem peab saama päevasoodustusi määrata.
+
 24. Arvet peab saama tasuda.
+
 25. Vahetuse vanem peab saama kassaseisu kinnitada.
 
 
-*Vahetuse vanema intervjuust tulevad nõuded:
+**Vahetuse vanema intervjuust tulenevad nõuded:**
+
 1. Vahetuse vanemal on süsteemis ka ettekandja funktsioonid.
-2. Süsteem ei lase ettekandjal sisse logida enne kui kassaseis on fikseeritud.
-3. Süsteem võimaldab tellimust redigeerida kuni see pole kööki/baariletti saadetud.
+
+2. Süsteem ei lase ettekandjal sisse logida enne, kui kassaseis on fikseeritud.
+
+3. Süsteem võimaldab tellimust redigeerida, kuni see pole kööki/baariletti saadetud.
+
 4. Vahetuse vanem peab saama arvele suvalist soodustust määrata.
-5. Vahetuse vanem peab saama restorani juhatajat kauba juurdetellimise vajadusest  teavitada.
+
+5. Vahetuse vanem peab saama restoranijuhatajat kauba juurdetellimise vajadusest teavitada.
+
 6. Vahetuse vanem peab saama kaupa lisada restorani inventari.
+
 7. Süsteem peab omistama igale tootele koodi, mille abil tooteid eristatakse.
+
 8. Tooteid peab saama hierarhilisteks gruppideks jagada.
+
 9. Süsteem peab toetama traditsioonilisi ühikuid (nt pint).
 
 
-*Restoranijuhataja intervjuust tulevad nõuded:
+**Restoranijuhataja intervjuust tulevad nõuded:**
+
 1. Restoranijuhataja peab saama kesksest laost kaupa juurde tellida.
+
 2. Restoranijuhataja peab saama süsteemi ettekandjaid ja vahetuse vanemaid lisada.
+
 3. Restoranijuhataja peab saama ettekandjaid ja vahetuse vanemaid süsteemist kustutada.
+
 4. Restoranijuhataja peab nägema ettekandjate kuukäivet (et selle põhjal palgalisa arvutada).
+
 5. Restoranijuhataja peab süsteemis nägema oma restorani päeva, nädala, kuu ja kvartali finantsaruannet.
+
 6. Süsteem peab statistikat visualiseerima.
+
 7. Süsteem peab võimaldama kauba mahakandmist.
+
 8. Iga restoran peab süsteemi kaudu saama kaupa tellida ainult oma riigi kesklaost.
+
 9. Restoranijuhataja peab saama ettekandja rolli muuta vahetuse vanema rolliks.
+
 10. Süsteemis peab kajastuma iga restorani menüü.
+
 11. Restoranijuhataja peab saama menüüd muuta.
+
 12. Ettekandjad peavad tellimustesse saama sisestada ka tooteid, mida pole menüüs.
+
 13. Ettevõtte juhtkonna liikmed peavad saama saata püsiklientidele kampaaniapakkumisi.
 
 
-*Ettevõtte juhtkonna intervjuust tulevad nõuded:
-1. Ettevõtte juhtkond peab saama erinevatele riikidele seadistada summa limiiti, millest suuremaid tellimusi tavakliendid, kes pole esitanud krediitkaarti, ei saa teha.
+**Ettevõtte juhtkonna liikme intervjuust tulenevad nõuded:**
+
+1. Ettevõtte juhtkond peab saama erinevatele riikidele seadistada summa limiiti sulgemata tellimusele, millest suuremaid tellimusi tavakliendid, kes pole esitanud krediitkaarti, ei saa teha.
+
 2. Ettevõtte juhtkond peab saama süsteemi lisada uusi krediitkaarte makseviisidena.
+
 3. Süsteem peab võimaldama kinkekaartidega tasumist.
+
 4. Süsteemi peab saama lisada ettevõtte logo.
+
 5. Ühes restoranis välja antud kliendikaart peab töötama kõigis ettevõtte restoranides.
+
 6. Ettevõtte juhtkond peab saama sorteerida ja filtreerida restoranide aruandeid.
+
 7. Vahetuse vanem peab saama vaadata, millised ettekandjad on sisse loginud ja neid välja logida.
-8. Restorani juhataja peab saama ettevõtte juhtkonnale restorani finantsaruandeid saata.
+
+8. Restoranijuhataja peab saama ettevõtte juhtkonnale restorani finantsaruandeid saata.
+
 9. Süsteemi kasutajaliidese keelt peab saama valida.
 10. Ettevõtte juhtkond peab saama toodetele hindasid määrata.
 11. Ettevõtte juhtkond peab saama iga riigi jaoks igale tootele eri hinna määrata.
