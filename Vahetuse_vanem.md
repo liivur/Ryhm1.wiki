@@ -16,40 +16,75 @@ _**4. Kuidas peaks andma süsteemile märku, et kassaseis on korras?**_
 
 Vahetuse vanemana sisestaks ülemparooli.
 
-5. Ka peaks olema võimalus, et esineb eriolukordi, kus kassaseisu ei fikseerita?
+_**5. Ka peaks olema võimalus, et esineb eriolukordi, kus kassaseisu ei fikseerita?**_
+
 Ei, see on rangelt keelatud.
-6. Mis tagab selle, et ettekandja ei saaks tööd alustada, kui kassaseis on fikseerimata?
+
+_**6. Mis tagab selle, et ettekandja ei saaks tööd alustada, kui kassaseis on fikseerimata?**_
+
 Süsteem ei võimalda fikseerimata kassas tööd alustada.
-7. Mille põhjal päevasoodustusi peaks määrama?
+
+_**7. Mille põhjal päevasoodustusi määramate?**_
+
 Kui midagi on üle, siis seda tuleb lihtsalt odavamalt müüa. 
-8. Kas peaks olema võimalik ka lauda istumata otse kassast tellimuse esitada?
-Saab, sellisel juhul tuleb kohe ka arve tasuda.
-9. Mis on arve loomise tüüpilised vead?
+
+_**8. Kas peaks olema võimalik ka lauda istumata otse kassast tellimuse esitada?**_
+
+Peaks, sellisel juhul tuleb kohe ka arve tasuda.
+
+_**9. Mis on arve loomise tüüpilised vead?**_
+
 Vale toote või vale koguse sisestamine.
-9.1. Kas süsteem peaks võimaldama tellimust redigeerida, kuni tellimust pole saadetud kööki või baari?
+
+_**10. Kas süsteem peaks võimaldama tellimust redigeerida, kuni tellimust pole saadetud kööki või baari?**_
+
 Jah
-10. Mitu arvet keskmiselt päeva jooksul tekib?
+
+_**11. Mitu arvet keskmiselt päeva jooksul tekib?**_
+
 Umbes 50 kuni 100 arvet. Kõige töökamatel päevadel 150.
-11. Mitu ettekandjat samal ajal tööl on?
+
+_**12. Mitu ettekandjat samal ajal tööl on?**_
+
 4 kuni 5.
-12. Kuidas vahetuse vanem pretensioone lahendab?
+
+_**13. Kuidas vahetuse vanem pretensioone lahendab?**_
+
 Sõltuvalt probleemist antakse tavaliselt kliendile midagi tasuta või soodsamalt.
-13. Mis juhtub siis, kui kaup on otsa saamas ?
+
+_**14. Mis juhtub siis, kui kaup on otsa saamas ?**_
+
 Teavitan juhatajat, et on kaupa vaja juurde tellida.
-13.1 Kas soovite juhatajat teavitada läbi POS-süsteemi?
+
+_**15. Kas soovite juhatajat teavitada läbi POS-süsteemi?**_
+
 Jah
-14. Kuidas Te organiseerite kauba vastuvõtmist?
+
+_**16. Kuidas Te organiseerite kauba vastuvõtmist?**_
+
 Praegu pean kirjutama allkirju, et kinnitada kauba kohale jõudmist.
-15. Kuidas kaup süsteemi jõuab?
+
+_**17. Kuidas kaup süsteemi jõuab?**_
+
 Skaneeritakse triipkoodiga.
-16. Mille järgi võiks uues süsteemis tooteid eristatada?
+
+_**18. Mille järgi võiks uues süsteemis tooteid eristada?**_
+
 Firmasisese tootekoodi abil.
-17. Milline on teie praeguste toodete kataloogi struktuur?
+
+_**19. Milline on teie praeguste toodete kataloogi struktuur?**_
+
 Kataloog on tootegruppideks jaotatud.
-18. Kas müüte sama toodet erinevates kogustes?
+
+_**20. Kas müüte sama toodet erinevates kogustes?**_
+
 Jah, kuid neid loetakse kui erinevaid tooteid.
-19. Kas süsteem peab toetama näiteks ka traditsioonilisi ühikuid nagu pint ja klaas?
+
+_**21. Kas süsteem peab toetama näiteks ka traditsioonilisi ühikuid nagu pint ja klaas?**_
+
 Jah
-20. Kas Teie õllerestoranis kasutatakse puutetundlikke seadmeid?
+
+_**22. Kas Teie õllerestoranis kasutatakse puutetundlikke seadmeid?**_
+
 Hetkel mitte, kuid see on kaua plaanis olnud.
 
