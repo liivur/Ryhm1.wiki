@@ -15,6 +15,7 @@
 **Intervjuude protokollid**
 
 **Ettekandja**
+
 1.Mida tavaliselt tehakse vahetuse alguses?
 Vahetuse alguses login sisse (vahetuse vanem fikseerib kassaseisu) ja hakkan kliente ootama.
 2. Mis käitumisjuhiseid ettekandjad täidavad, kui märkavad klienti restorani sisenemas?
