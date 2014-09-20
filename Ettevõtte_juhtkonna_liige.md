@@ -28,7 +28,7 @@ _**7. Kas süsteem peab võimaldama töötajatevahelist suhtlust?**_
 
 Ei, meil on selleks teised vahendid.
 
-_**8. Kas esineb olukordi, kus on vaja ajutiselt anda kasutajatele kõrgema ametiastme õigusi? **_ 
+_**8. Kas esineb olukordi, kus on vaja ajutiselt anda kasutajatele kõrgema ametiastme õigusi?**_
      
 Ei, meil ei esine selliseid olukordi.
 
