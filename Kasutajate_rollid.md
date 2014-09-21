@@ -4,3 +4,5 @@
 3. Restoranijuhatajad,
 4. Ettevõtte juhtkond,
 5. Laotöötajad.
+
+Kokkadele ning baarimeestele kuvatakse ainult infot, neil pole oma kasutajakontosid.
