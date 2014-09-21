@@ -5,4 +5,4 @@
 4. Ettevõtte juhtkond,
 5. Laotöötajad.
 
-Kokkadele ning baarimeestele kuvatakse ainult infot, mida valmistada. Neil pole oma kasutajakontosid.
+Kokkadele ning baarimeestele kuvatakse ainult infot, mida valmistada(söök/jook). Neil pole oma kasutajakontosid.
