@@ -14,7 +14,7 @@ Juhatame kliendi lauda, laseme tutvuda menüüga ning siis ootame tellimuse esit
 
 **_4. Milliseid tegevusi Te teete kassaautomaadi juures?_**
 
-Sisestan tellimuse. Kuna õllerestoranid pakuvad kindlasti ka toitu, siis söögi tellimuse info läheb köögiseadmesse, kus kuvatakse info kokkadele. Joogi korral väljastab kassasüsteem info baariseadmesse,kus kuvatakse baarimehele info, mille alusel baarimees serveerib joogi.
+Sisestan tellimuse. Kuna õllerestoranid pakuvad kindlasti ka toitu, siis söögi tellimuse info läheb köögiseadmesse, kus kuvatakse info kokkadele. Joogi korral väljastab kassasüsteem info baariseadmesse, kus kuvatakse baarimehele info, mille alusel baarimees serveerib joogi.
 
 _**5. Mis hetkel info kööki läheb?**_
 
