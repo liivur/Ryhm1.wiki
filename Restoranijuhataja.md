@@ -12,7 +12,7 @@ _**3. Millised neist?**_
 
 Kindlasti nimi, e-mail, isikukood, telefoninumber.
 
-_**4. Milline statistika ettevõttest on POS-seadmes vajalik?**_
+_**4. Milline statistika ettevõttest on POS-süsteemis vajalik?**_
 
 Päeva käive, ettekandja käive, tellimuste arv, kassa algne seis, kassa lõppseis, populaarsed tooted, suurima käibega töötunnid.
 
