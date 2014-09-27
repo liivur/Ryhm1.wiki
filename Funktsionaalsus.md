@@ -52,6 +52,8 @@
 
 25. Vahetuse vanem peab saama kassaseisu kinnitada.
 
+26. Toodet peab saama lisada tellimusele.
+
 
 **Vahetuse vanema intervjuust tulenevad nõuded:**
 
