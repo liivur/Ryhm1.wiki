@@ -25,5 +25,7 @@ Lisasime plaani lõppu neljast sektorist koosneva sektordiagrammi - P1-üleannet
 
 ## Juhend plaani lugemiseks ning plaani link
 
+Plaan koosnev kahest leheküljest: "Ülesanded" ja "Kokkuvõte".
+### Lehekülg "Ülesanded"
 Tabelis on toodud välja ülesannete prioriteedid eri värvidega: P1 on helesinine, P2 on heleroheline, P3 on helepunane ja P4 on heleoranž.
 Tabeli
