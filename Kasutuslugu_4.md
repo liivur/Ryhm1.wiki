@@ -1,4 +1,4 @@
-## Püsikliendikaardi väljastamine
+## Kliendikaardi väljastamine
 
 _**1. Eeltingimused:**_
 
