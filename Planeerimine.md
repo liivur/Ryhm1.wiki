@@ -22,3 +22,8 @@ Projektiplaani põhjal esitame järgmised hinnangud:
 * Milline on kõigi nõuete realiseerimise ajaline maht? 
 
 Lisasime plaani lõppu neljast sektorist koosneva sektordiagrammi - P1-üleannete kogu aeg, P2-üleannete kogu aeg, P3-üleannete kogu aeg ja P4-üleannete kogu aeg.
+
+## Juhend plaani lugemiseks
+
+Tabelis on toodud välja ülesannete prioriteedid eri värvidega: P1 on helesinine, P2 on heleroheline, P3 on helepunane ja P4 on heleoranž.
+Tabeli
