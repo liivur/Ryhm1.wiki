@@ -21,7 +21,7 @@ _**1. Eeltingimused:**_
  * Kaardiga maksmise puhul kasutaja vajutab nuppu “Maksa kaardiga”.
    * Krediitkaardi puhul tõmmatakse kaart kaardilugemissüsteemist läbi. Väljastatakse tšekk. Klient annab allkirja väljastatud tšekile.
     * Deebetkaardi puhul klient sisestab kaardi makseaparaati. Klient sisestab PIN-koodi. Toimub ülekanne. 
- * Sularahaga maksmise puhul vajutatakse nuppu “Sularahamakse”
+ * Sularahaga maksmise puhul vajutatakse nuppu “Sularahamakse”.
 * Süsteemi lisatakse vastavat tüüpi makse, mis on seotud arvega.
 * Arve olekuks märgitakse süsteemis “Tasutud”.
 * Kasutaja prindib süsteemi abil kliendile tšeki.
