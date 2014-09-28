@@ -1,5 +1,5 @@
 # Kasutuslood
-Järgnevates kasutuslugudes (_Use cases_) on kirjeldatud kasutusloo nimi (_Title_), eeltingimused (_Preconditions_), põhitegutseja roll (_Primary Actor_), põhivoog (_Main Success Scenario_), võimalikud alternatiivsed vood (_Extensions_).
+Järgnevates kasutuslugudes (_Use cases_) on toodud kasutusloo nimi (_Title_), eeltingimused (_Preconditions_), põhitegutseja roll (_Primary Actor_), põhivoog (_Main Success Scenario_), võimalikud alternatiivsed vood (_Extensions_).
 
 _**Sõnad "tellimus" ning "arve" on erineva tähendusega. Tellimuse sulgemisel teeb süsteem tellimusest arve.**_
 
