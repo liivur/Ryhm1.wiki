@@ -30,7 +30,7 @@ Plaan koosnev kahest leheküljest: "Ülesanded" ja "Kokkuvõte".
 Tabelis on toodud välja ülesannete prioriteedid eri värvidega: P1 on helesinine, P2 on heleroheline, P3 on helepunane ja P4 on heleoranž.
 Tabeli vasakus osas on toodud P1 puhul välja viited kasutuslugudele (nt tähis UC1 viitab Kasutuslugu nr. 1-le).
 Tabeli vasakult teises veerus on viited Wikis toodud funktsionaaalsetele nõuetele jätgnevalt (x tähistab nõude järjekorranumbrit):
-Ex
-Vx
-Rx
-Jx
+* Ex: ettekandja intervjuust tulenevad nõuded,
+* Vx: vahetuse vanema intervjuust tulenevad nõuded,
+* Rx: restoranijuhataja intervjuust tulevad nõuded,
+* Jx: ettevõtte juhtkonna liikme intervjuust tulenevad nõuded.
