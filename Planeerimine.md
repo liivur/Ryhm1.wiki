@@ -1,0 +1,24 @@
+##Plaan
+
+Projekti töö- ja arendustegevuse plaani koostasime _Google_'i veebipõhise arvutustabelina. Jagasime töö vastavalt funktsionaalsetele nõuetele väiksemateks ülesanneteks, millel on olemas järgnev:
+
+* Kirjeldus (mida tuleb teostada)
+* Teostaja
+* Prioriteet
+* Eeldatav mahuhinnang (tundides) 
+
+Tööülesanded jaotasime rühmaliikmete vahel. arvestasime,et iga rühmaliige teeb tööpäevas 8 tundi tööd. Planeeritud tööde teostamisel peavad olema realiseeritud kõik nõuded, mis süsteemile seadsime. Tööülesannetele prioriteetide määramisel lähtusime järgmistest prioriteediklassidest:
+
+* P1 – Ülesanne on analüüsitud kasutuslugudena ning omab kõrgeimat prioriteeti
+* P2 – Ülesanne tuleb teostada enne lahenduse esimese versiooni kasutusse võtmist restoranides
+* P3 – Ülesanne tuleb teostada, kuid seda võib teha pärast esimese versiooni kasutusse võtmist
+* P4 – Ülesanne tuleb teostada, kuid omab madalaimat prioriteeti
+
+Projektiplaani põhjal esitame järgmised hinnangud:
+
+* Millisel kuupäeval algab süsteemi kasutamine restoranides ( _going live_ )?
+* Milline on P1+P2 tööde eeldatav ajaline kogumaht?
+* Milline on P1+P2+P3 tööde eeldatav ajaline kogumaht?
+* Milline on kõigi nõuete realiseerimise ajaline maht? 
+
+Lisasime plaani lõppu neljast sektorist koosneva sektordiagrammi - P1-üleannete kogu aeg, P2-üleannete kogu aeg, P3-üleannete kogu aeg ja P4-üleannete kogu aeg.
