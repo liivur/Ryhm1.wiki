@@ -24,7 +24,7 @@ _**1. Eeltingimused:**_
 * Süsteem määrab tellimusele unikaalse ID.
 * Süsteem määrab tellimusele aktiivse kasutaja konto ID.
 * Süsteem määrab tellimusele staatuse “Avatud”.
-* Kasutaja lisab toote (=> Sisaldab kasutuslugu: Toote lisamine tellimusle)
+* Kasutaja lisab toote (=> Sisaldab kasutuslugu: Toote lisamine tellimusele)
 * Kasutaja vajutab nupule “Saada edasi”.
 * Söögitoote info saadab süsteem köögiseadmesse pärast nupuvajutust.
 * Joogitoote info saadab süsteem  baariseadmesse pärast nupuvajutust.
