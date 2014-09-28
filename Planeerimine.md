@@ -7,7 +7,7 @@ Projekti töö- ja arendustegevuse plaani koostasime _Google_'i veebipõhise arv
 * Prioriteet
 * Eeldatav mahuhinnang (tundides) 
 
-Tööülesanded jaotasime rühmaliikmete vahel. arvestasime,et iga rühmaliige teeb tööpäevas 8 tundi tööd. Planeeritud tööde teostamisel peavad olema realiseeritud kõik nõuded, mis süsteemile seadsime. Tööülesannetele prioriteetide määramisel lähtusime järgmistest prioriteediklassidest:
+Tööülesanded jaotasime rühmaliikmete vahel. Arvestasime, et iga rühmaliige teeb tööpäevas 8 tundi tööd. Planeeritud tööde teostamisel peavad olema realiseeritud kõik nõuded, mis süsteemile seadsime. Tööülesannetele prioriteetide määramisel lähtusime järgmistest prioriteediklassidest:
 
 * P1 – Ülesanne on analüüsitud kasutuslugudena ning omab kõrgeimat prioriteeti
 * P2 – Ülesanne tuleb teostada enne lahenduse esimese versiooni kasutusse võtmist restoranides
