@@ -8,3 +8,4 @@ _**Sõnad "tellimus" ning "arve" on erineva tähendusega. Tellimuse sulgemisel t
 * [**Kasutuslugu nr. 3 `(UC3)`**](https://github.com/liivur/Ryhm1/wiki/Kasutuslugu_3)
 * [**Kasutuslugu nr. 4 `(UC4)`**](https://github.com/liivur/Ryhm1/wiki/Kasutuslugu_4)
 * [**Kasutuslugu nr. 5 `(UC5)`**](https://github.com/liivur/Ryhm1/wiki/Kasutuslugu_5)
+* [**Kasutuslugu nr. 6 `(UC6)`**](https://github.com/liivur/Ryhm1/wiki/Kasutuslugu_6)
