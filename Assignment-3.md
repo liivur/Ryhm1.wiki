@@ -24,3 +24,5 @@ Jagasime meile antud programmeerimisülesande alamülesanneteks. Kasutasime _git
 9. Sellepärast, et soovisime logiinfo eraldi faili panna, pidime tegema lisatööd, mis võttis arvatust aega rohkem.
 
 10. Antud ülesanne sai sooritatud vastavalt plaanile, mida rühmaliikmed edukalt täitsid.
+
+11. Programm on kirjutatud inglise keeles, et vältida tähemärkide konflikte. Kommentaarid on aga kirjutatud eesti keeles.
