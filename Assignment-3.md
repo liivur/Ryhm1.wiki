@@ -17,4 +17,10 @@ Jagasime meile antud programmeerimisülesande alamülesanneteks. Kasutasime _git
 
 6. **NB! Käsu "ant dist" saab anda ainult käsureal.** Selle tulemusena tekib kausta "build" kaust "jar", milles on käivitatav jar-fail, mida käivitades avaneb meie kodutöö programm.
 
-7. Failis "app.log" sisaldub nõutud formaadis logiinfo. Logiinfo on lihtsamal kujul kujutatud ka Eclipse'i konsoolis. Fail "app.log" tekib meie POS-kausta. Eclipse'is võib teha pärast programmi käivitamist "Refresh'i", et faili tekkimine oleks ka seal näha.
+7. Kodutöö programm avaneb loomulikult ka Eclipse'is Intro klassi käivitades. 
+
+8. Failis "app.log" sisaldub nõutud formaadis logiinfo. Logiinfo on lihtsamal kujul kujutatud ka Eclipse'i konsoolis. Fail "app.log" tekib meie POS-kausta. Eclipse'is võib teha pärast programmi käivitamist "Refresh'i", et faili tekkimine oleks ka seal näha (võib ka lihtsalt projektikausta op.süsteemi exploreris vaadata).
+
+9. Sellepärast, et soovisime logiinfo eraldi faili panna, pidime tegema lisatööd, mis võttis arvatust aega rohkem.
+
+10. Antud ülesanne sai siiski tehtud pidades kinni alguses kirja pandud plaanist, mida rühmaliikmed edukalt täitsid.
