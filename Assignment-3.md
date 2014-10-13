@@ -23,4 +23,4 @@ Jagasime meile antud programmeerimisülesande alamülesanneteks. Kasutasime _git
 
 9. Sellepärast, et soovisime logiinfo eraldi faili panna, pidime tegema lisatööd, mis võttis arvatust aega rohkem.
 
-10. Antud ülesanne sai siiski tehtud pidades kinni alguses kirja pandud plaanist, mida rühmaliikmed edukalt täitsid.
+10. Antud ülesanne sai sooritatud pidades kinni alguses kirja pandud plaanist, mida rühmaliikmed edukalt täitsid.
