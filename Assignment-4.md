@@ -26,9 +26,34 @@ Joonis 3
 
 > List the subclasses of the java.awt.Container class, which regularly call doLayout() method (if you randomly use the application, Hint: put the breakpoint to the method Container#doLayout())
 
-_**3. Loetleda klassi "java.awt.Container" alamklasse, millel regulaarselt kutsutakse "doLayout()" meetodit, kui rakendust suvaliselt kasutate, vihje : pange "breakpoint" meetodile "Container#doLayout()))"**_
+_**3. Loetleda klassi "java.awt.Container" alamklasse, millel regulaarselt kutsutakse "doLayout()" meetodit, kui rakendust suvaliselt kasutate, vihje : pange "breakpoint" meetodile "Container#doLayout())"**_
 
-TXTXTXTXTXTXTXTX
+Seekord käis _breakpoint_ ' i seadmine Container.class kaudu [Abiviide](http://www.vogella.com/tutorials/EclipseDebugging/article.html#advanced_class) (Joonis 4).
+
+Joonis 4
+![](http://kodu.ut.ee/~erik2910/multimeedia/3.1.PNG)
+
+Sammude kaupa läbides näitas _debugger_ erinevaid alamklasse ilmumas (Joonised 5-8 tegevusest)
+
+
+Joonis 5
+![](http://kodu.ut.ee/~erik2910/multimeedia/3.2.PNG)
+
+
+Joonis 6
+![](http://kodu.ut.ee/~erik2910/multimeedia/3.3.PNG)
+
+
+Joonis 7
+![](http://kodu.ut.ee/~erik2910/multimeedia/3.4.PNG)
+
+
+Joonis 8
+![](http://kodu.ut.ee/~erik2910/multimeedia/3.5.PNG)
+
+
+Seega eelneva põhjal saame anda **umbes** loetelu nõutud klassidest:
+IntroUI, JRootPane, JPanel, JLabel, JLayeredPane, SalesSystemUI, JTabbedPane, JButton, CellRendererPane, PurchaseItemPanel, JTextField, WindowsScrollBarUI, JScrollPane, JViewport, JTable, JTableHeader.
 
 > How many times the constructor new String() (without argument) in the class java.lang.String is used after pressing the New purchase button. 
 
