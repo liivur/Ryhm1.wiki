@@ -6,7 +6,7 @@ _**1. Nimetada vähemalt üks meetod, millesse "breakpoint"-i lisamine lõpetab 
 
 Kui panime _breakpoint_ ' i meetodile _newPurchaseButtonClicked()_ (Joonis 1), siis oli antud nõue täidetud. Programmi uurimisel _debugger_ ' iga selgus ka, et näiteks pannes eelpoolmainitud meetodis asuvale _startNewSale()_ ' ile (Joonis 2) breakpoint ' i, on taas nõutud tulemus olemas.
 
-![](https://app.box.com/s/u0tz9tfnf3hozkylylvc)
+![](http://ut.ee/~erik2910/multimeedia/1.1.png)
 
 > Name a method, where a breakpoint will stop the application execution right after pressing the "Confirm" button (during confirming the order). 
 
