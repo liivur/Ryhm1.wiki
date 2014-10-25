@@ -28,7 +28,7 @@ Joonis 3
 
 _**3. Loetleda klassi "java.awt.Container" alamklasse, millel regulaarselt kutsutakse "doLayout()" meetodit, kui rakendust suvaliselt kasutate, vihje : pange "breakpoint" meetodile "Container#doLayout())"**_
 
-Seekord käis _breakpoint_ ' i seadmine Container.class kaudu [Abiviide](http://www.vogella.com/tutorials/EclipseDebugging/article.html#advanced_class) (Joonis 4).
+Seekord käis _doLayout()_ ' ile _breakpoint_ ' i seadmine Container.class kaudu [Abiviide](http://www.vogella.com/tutorials/EclipseDebugging/article.html#advanced_class) (Joonis 4).
 
 Joonis 4
 ![](http://kodu.ut.ee/~erik2910/multimeedia/3.1.PNG)
