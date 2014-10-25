@@ -22,10 +22,11 @@ Vastuseks sobib paketis `ee.ut.math.tvt.salessystem.ui.tabs` olev meetod _submit
 Joonis 3
 ![](http://kodu.ut.ee/~erik2910/multimeedia/2.1.PNG)
 
+--------------------------------------------------------------------------------------------------------------
 
 > List the subclasses of the java.awt.Container class, which regularly call doLayout() method (if you randomly use the application, Hint: put the breakpoint to the method Container#doLayout())
 
-_**3. Loetleda klassi "java.awt.Container" alamklasse, millel regulaarselt kutsutakse "doLayout()" meetodit kui rakendust suvaliselt kasutate, Vihje : pange "breakpoint" meetodile "Container#doLayout()))"**_
+_**3. Loetleda klassi "java.awt.Container" alamklasse, millel regulaarselt kutsutakse "doLayout()" meetodit, kui rakendust suvaliselt kasutate, vihje : pange "breakpoint" meetodile "Container#doLayout()))"**_
 
 TXTXTXTXTXTXTXTX
 
