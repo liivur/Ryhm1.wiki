@@ -35,7 +35,7 @@ Joonis 4
 
 
 
-Sammude kaupa läbides näitas _debugger_ erinevaid alamklasse ilmumas (Joonised 5-8 nädetena tegevusest)
+Sammude kaupa läbides näitas _debugger_ erinevaid alamklasse ilmumas (Joonised 5-8 nädetena tegevusest).
 
 
 Joonis 5
@@ -61,7 +61,7 @@ IntroUI, JRootPane, JPanel, JLabel, JLayeredPane, SalesSystemUI, JTabbedPane, JB
 
 _**4. Mitu korda kasutatakse konstruktorit "new String()" (argumentideta) klassis java.lang.String pärast "New purchase" nupu vajutamist?**_
 
-TXTXTXTXTXTXTXTX
+Otsisin _Outline_ ' ist jälle õige klassi (Joonis 9), siis sealt argumentideta String konstruktori, seadsin _breakpoint_ ' i (Joonis 10). Pärast "New purchase" nupu vajutamist antud konstruktorit ei kasutatagi ehk **0 korda** kasutatakse seda.
 
 > How many times the constructor new JPanel() (without argument) in the class javax.swing.JPanel is used after pressing the New purchase button.
 
