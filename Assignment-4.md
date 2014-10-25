@@ -12,5 +12,10 @@ TXTXTXTXTXTXTXTX
 
 TXTXTXTXTXTXTXTX
 
+> List the subclasses of the java.awt.Container class, which regularly call doLayout() method (if you randomly use the application, Hint: put the breakpoint to the method Container#doLayout())
 
+**_3. Loetleda klassi "java.awt.Container" alamklasse, millel regulaarselt kutsutakse "doLayout()" meetodit kui rakendust suvaliselt kasutate, Vihje : pange "breakpoint" meetodile "Container#doLayout()))" _**
 
+TXTXTXTXTXTXTXTX
+
+> How many times the constructor new String() (without argument) in the class java.lang.String is used after pressing the New purchase button. 
