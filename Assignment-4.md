@@ -14,8 +14,18 @@ TXTXTXTXTXTXTXTX
 
 > List the subclasses of the java.awt.Container class, which regularly call doLayout() method (if you randomly use the application, Hint: put the breakpoint to the method Container#doLayout())
 
-**_3. Loetleda klassi "java.awt.Container" alamklasse, millel regulaarselt kutsutakse "doLayout()" meetodit kui rakendust suvaliselt kasutate, Vihje : pange "breakpoint" meetodile "Container#doLayout()))" _**
+_**3. Loetleda klassi "java.awt.Container" alamklasse, millel regulaarselt kutsutakse "doLayout()" meetodit kui rakendust suvaliselt kasutate, Vihje : pange "breakpoint" meetodile "Container#doLayout()))"**_
 
 TXTXTXTXTXTXTXTX
 
 > How many times the constructor new String() (without argument) in the class java.lang.String is used after pressing the New purchase button. 
+
+_**4. Mitu korda kasutatakse konstruktorit "new String()" (argumentideta) klassis java.lang.String pärast "New purchase" nupu vajutamist?**_
+
+TXTXTXTXTXTXTXTX
+
+> How many times the constructor new JPanel() (without argument) in the class javax.swing.JPanel is used after pressing the New purchase button.
+
+_**5. Mitu korda kasutatakse konstruktorit "new JPanel()" (argumentideta) klassis "javax.swing.JPanel" pärast "New purchase" nupu vajutamist ?**_
+
+TXTXTXTXTXTXTXTX
