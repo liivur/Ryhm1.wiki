@@ -57,12 +57,21 @@ Joonis 8
 Seega eelneva tegevuse põhjal saame anda **umbes** loetelu nõutud klassidest:
 IntroUI, JRootPane, JPanel, JLabel, JLayeredPane, SalesSystemUI, JTabbedPane, JButton, CellRendererPane, PurchaseItemPanel, JTextField, WindowsScrollBarUI, JScrollPane, JViewport, JTable, JTableHeader.
 
+--------------------------------------------------------------------------------------------------------------
 > How many times the constructor new String() (without argument) in the class java.lang.String is used after pressing the New purchase button. 
 
 _**4. Mitu korda kasutatakse konstruktorit "new String()" (argumentideta) klassis java.lang.String pärast "New purchase" nupu vajutamist?**_
 
 Otsisin _Outline_ ' ist jälle õige klassi (Joonis 9), siis sealt argumentideta String konstruktori, seadsin _breakpoint_ ' i (Joonis 10). Pärast "New purchase" nupu vajutamist antud konstruktorit ei kasutatagi ehk **0 korda** kasutatakse seda.
 
+Joonis 9
+![](http://kodu.ut.ee/~erik2910/multimeedia/4.1.PNG)
+
+
+Joonis 10
+![](http://kodu.ut.ee/~erik2910/multimeedia/4.2.PNG)
+
+--------------------------------------------------------------------------------------------------------------
 > How many times the constructor new JPanel() (without argument) in the class javax.swing.JPanel is used after pressing the New purchase button.
 
 _**5. Mitu korda kasutatakse konstruktorit "new JPanel()" (argumentideta) klassis "javax.swing.JPanel" pärast "New purchase" nupu vajutamist ?**_
