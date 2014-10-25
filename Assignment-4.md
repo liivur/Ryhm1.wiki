@@ -33,7 +33,9 @@ Seekord käis _breakpoint_ ' i seadmine Container.class kaudu [Abiviide](http://
 Joonis 4
 ![](http://kodu.ut.ee/~erik2910/multimeedia/3.1.PNG)
 
-Sammude kaupa läbides näitas _debugger_ erinevaid alamklasse ilmumas (Joonised 5-8 tegevusest)
+
+
+Sammude kaupa läbides näitas _debugger_ erinevaid alamklasse ilmumas (Joonised 5-8 nädetena tegevusest)
 
 
 Joonis 5
@@ -52,7 +54,7 @@ Joonis 8
 ![](http://kodu.ut.ee/~erik2910/multimeedia/3.5.PNG)
 
 
-Seega eelneva põhjal saame anda **umbes** loetelu nõutud klassidest:
+Seega eelneva tegevuse põhjal saame anda **umbes** loetelu nõutud klassidest:
 IntroUI, JRootPane, JPanel, JLabel, JLayeredPane, SalesSystemUI, JTabbedPane, JButton, CellRendererPane, PurchaseItemPanel, JTextField, WindowsScrollBarUI, JScrollPane, JViewport, JTable, JTableHeader.
 
 > How many times the constructor new String() (without argument) in the class java.lang.String is used after pressing the New purchase button. 
