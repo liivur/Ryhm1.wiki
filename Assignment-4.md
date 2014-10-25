@@ -8,6 +8,9 @@ Kui panime _breakpoint_ ' i meetodile _newPurchaseButtonClicked()_ (Joonis 1), s
 
 ![](http://kodu.ut.ee/~erik2910/multimeedia/1.1.PNG)
 
+
+![](http://kodu.ut.ee/~erik2910/multimeedia/1.2.PNG)
+
 > Name a method, where a breakpoint will stop the application execution right after pressing the "Confirm" button (during confirming the order). 
 
 **_2. Nimetage meetod, kuhu "breakpoint"-i panemine peatab programmi töö kohe pärast "Confirm" nupu vajutamist (ostu kinnitamisel)._**
