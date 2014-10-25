@@ -76,4 +76,12 @@ Joonis 10
 
 _**5. Mitu korda kasutatakse konstruktorit "new JPanel()" (argumentideta) klassis "javax.swing.JPanel" pärast "New purchase" nupu vajutamist ?**_
 
-TXTXTXTXTXTXTXTX
+Mitte ühtegi korda ehk **0 korda** kasutatakse antud konstruktorit pärast "New purchase" nupu vajutamist. Selleni jõudsin jälle õige _breakpoint_ ' i seadistamisega (Joonised 11 ja 12).
+
+
+Joonis 11
+![](http://kodu.ut.ee/~erik2910/multimeedia/5.1.PNG)
+
+
+Joonis 12
+![](http://kodu.ut.ee/~erik2910/multimeedia/5.2.PNG)
