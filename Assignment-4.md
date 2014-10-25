@@ -15,9 +15,13 @@ Joonis 2
 --------------------------------------------------------------------------------------------------------------
 > Name a method, where a breakpoint will stop the application execution right after pressing the "Confirm" button (during confirming the order). 
 
-**_2. Nimetage meetod, kuhu "breakpoint"-i panemine peatab programmi töö kohe pärast "Confirm" nupu vajutamist (ostu kinnitamisel)._**
+**_2. Nimetage üks meetod, kuhu "breakpoint"-i panemine peatab programmi töö kohe pärast "Confirm" nupu vajutamist (ostu kinnitamisel)._**
 
-TXTXTXTXTXTXTXTX
+Vastuseks sobib paketis `ee.ut.math.tvt.salessystem.ui.tabs` olev meetod _submitPurchaseButtonClicked()_ (Joonis 3).
+
+Joonis 3
+![](http://kodu.ut.ee/~erik2910/multimeedia/2.1.PNG)
+
 
 > List the subclasses of the java.awt.Container class, which regularly call doLayout() method (if you randomly use the application, Hint: put the breakpoint to the method Container#doLayout())
 
