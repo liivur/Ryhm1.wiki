@@ -4,7 +4,7 @@
 
 _**1. Nimetada vähemalt üks meetod, millesse "breakpoint"-i lisamine lõpetab programmi töö pärast "New purchase" nupu vajutamist.**_
 
-Kui panime _breakpoint_ ' i meetodile _newPurchaseButtonClicked()_ (Joonis 1), siis oli antud nõue täidetud. Programmi uurimisel _debugger_ ' iga selgus ka, et näiteks pannes eelpoolmainitud meetodis asuvale _startNewSale()_ ' ile (Joonis 2) breakpoint ' i, on taas nõutud tulemus olemas.
+Kui panime _breakpoint_ ' i meetodile _newPurchaseButtonClicked()_ (Joonis 1), siis oli antud nõue täidetud. Programmi uurimisel _debugger_ ' iga selgus ka, et näiteks pannes eelpoolmainitud meetodis asuvale _startNewSale()_ ' ile (Joonis 2) _breakpoint_ ' i, on taas nõutud tulemus olemas. Mõlemad mainitud asukohad on leitavad paketis `ee.ut.math.tvt.salessystem.ui.tabs`.
 
 Joonis 1
 ![](http://kodu.ut.ee/~erik2910/multimeedia/1.1.PNG)
@@ -12,6 +12,7 @@ Joonis 1
 Joonis 2
 ![](http://kodu.ut.ee/~erik2910/multimeedia/1.2.PNG)
 
+--------------------------------------------------------------------------------------------------------------
 > Name a method, where a breakpoint will stop the application execution right after pressing the "Confirm" button (during confirming the order). 
 
 **_2. Nimetage meetod, kuhu "breakpoint"-i panemine peatab programmi töö kohe pärast "Confirm" nupu vajutamist (ostu kinnitamisel)._**
