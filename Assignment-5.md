@@ -17,7 +17,7 @@ TULEMUSTULEMUSTULEMUSTULEMUS
 
 > 2. Query that returns the date with the highest income (should return only one row). 
 
-_**2. Päring, mis tagastab kuupäeva, mis on kõige suurima käibega (Peab tagastama ainult ühe rea) **_
+**_2. Päring, mis tagastab kuupäeva, mis on kõige suurima käibega (Peab tagastama ainult ühe rea)_**
 
 
 PÄRINGPÄRINGPÄRINGPÄRINGPÄRING
