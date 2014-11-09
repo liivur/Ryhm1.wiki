@@ -19,6 +19,7 @@ TULEMUSTULEMUSTULEMUSTULEMUS
 
 _**Päring, mis tagastab kuupäeva, mis on kõige suurima käibega (Peab tagastama ainult ühe rea) **_
 
+
 PÄRINGPÄRINGPÄRINGPÄRINGPÄRING
 
 TULEMUSTULEMUSTULEMUSTULEMUS
