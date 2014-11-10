@@ -9,9 +9,9 @@ _**Luua ja esitada SQL-päringud, mis tagastavad:**_
 
 _**1. Päring, mis tagastab kõige populaarsema (ehk kõige rohkem müüdud) kauba nime, koguse, ühiku hinna ning ühiku hinna, mis on korrutatud kogu kogusega, mis müüdud (kõige populaarsem on see, mis andis suurimat sissetulekut - viimane veerg max number**_
 
-PÄRINGPÄRINGPÄRINGPÄRINGPÄRING
+select name, SUM(quantity) as quantity, itemprice, SUM(quantity)*itemprice as total from solditem group by stockitem_id, name, itemprice ORDER BY total DESC LIMIT 1
 
-TULEMUSTULEMUSTULEMUSTULEMUS
+Hazelnuts	2	26.0	52.0
 
 --------------------------------------------------------------------------------------------------------------
 
