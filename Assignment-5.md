@@ -20,7 +20,7 @@ Hazelnuts	2	26.0	52.0
 **_2. Päring, mis tagastab kuupäeva, mis on kõige suurima käibega (Peab tagastama ainult ühe rea)_**
 
 
-PÄRINGPÄRINGPÄRINGPÄRINGPÄRING
+select date from historyitem GROUP BY date ORDER BY SUM(totalprice) DESC LIMIT 1
 
-TULEMUSTULEMUSTULEMUSTULEMUS
+1.11.2014
 
