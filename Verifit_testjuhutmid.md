@@ -1,4 +1,4 @@
-# Ülesanne 2. Testjuhtumid
+## Ülesanne 2. Testjuhtumid
 
 * [**Testjuhtum nr. 1 `(TC1)`**](https://github.com/liivur/Ryhm1/wiki/Testjuhtum_1)
 * [**Testjuhtum nr. 2 `(TC2)`**](https://github.com/liivur/Ryhm1/wiki/Testjuhtum_2)
