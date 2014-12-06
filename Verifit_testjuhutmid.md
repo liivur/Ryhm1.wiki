@@ -2,11 +2,11 @@
 
 Loome vähemalt 5 testjuhtumit (test cases) funktsionaalsuste verifitseerimiseks. Need testjuhtumid katavad vähemalt 5 mitte-triviaalset funktsionaalset nõuet. Meie testjuhumite kirjeldustes on vähemalt järgnevad elemendid:
 
-*Testjuhtumi ID
-*Nõue (nõuded), mille täitmist verifitseeritakse
-*Sisendid, mida testitava funktsionaalsuse verifitseerimisel kasutatakse. Pöörame tähelepanu piirjuhtudele ning erinditele.
-*Sammud, mida verifitseerimise protsessis läbitakse.
-*Eeldatav lõpptulemus
+* Testjuhtumi ID
+* Nõue (nõuded), mille täitmist verifitseeritakse
+* Sisendid, mida testitava funktsionaalsuse verifitseerimisel kasutatakse. Pöörame tähelepanu piirjuhtudele ning erinditele.
+* Sammud, mida verifitseerimise protsessis läbitakse.
+* Eeldatav lõpptulemus
 
 Võime algseid nõudeid ka täpsustada või modifitseerida.
 
