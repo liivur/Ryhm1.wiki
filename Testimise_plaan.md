@@ -1,6 +1,6 @@
 ##Ülesanne 1. Testimise plaan
 
-Lõime verifitseerimiseks testimise plaani "Koduülesanne nr. 1" saadud funktsionaalsete nõuete põhjal. Kasutame Google spreadsheet ‘i projektiplaani arendusena:
+Lõime verifitseerimiseks testimise plaani "Koduülesanne nr. 1" saadud funktsionaalsete nõuete põhjal. Kasutame _Google spreadsheet_ ‘i projektiplaani arendusena:
 
 **Testimise plaan arvutustabelina [kättesaadav siit]()**.
 
