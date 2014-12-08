@@ -34,10 +34,10 @@ Andmebaasis on 10 püsikliendi kirjet, mitte ühegil neist pole ID’ks 11.
 
 3. Töötaja sisestab info järgmistesse väljadesse:
 
-* Eesnimi : Testi
-* Perenimi : Keissu
-* e-mail : testi.keissu@tarkvaratehnika.lv
-* krediitkaardi nr: 0000 0000 0000 0001
+ * Eesnimi : Testi
+ * Perenimi : Keissu
+ * e-mail : testi.keissu@tarkvaratehnika.lv
+ * krediitkaardi nr: 0000 0000 0000 0001
 
  Eeldatav vahetulemus: Kuvatakse endiselt sama kasutajaliides, aga kõik väljad on täidetud.
 
