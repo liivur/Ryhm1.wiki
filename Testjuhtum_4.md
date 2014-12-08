@@ -41,17 +41,30 @@ Andmebaasis on 10 püsikliendi kirjet, mitte ühegil neist pole ID’ks 11.
 
  Eeldatav vahetulemus: Kuvatakse endiselt sama kasutajaliides, aga kõik väljad on täidetud.
 
-Töötaja vajutab nuppu “Kinnita”.
-Eeldatav vahetulemus: Süsteem kontrollib, kas sellise isikukoodiga inimene leidub andmebaasis. Kuna sellist isikut ei leidu, luuakse andmebaasi unikaalse ID’ga (11) kirje, mis sisaldab Testi Keissu andmeid. Töötajale kuvatakse aken, mis annab talle teada, et süsteem on kaardi omistamiseks valmis.
-Töötaja salvestab selle unikaalse ID (11) omistamata kliendikaardile.
-Eeldatav vahetulemus: Kliendikaardiga on nüüd seotud Testi Keissu andmetega vastav andmebaasi kirje ID (11). Töötajale kuvatakse teade, mis annab talle teada, et info salvestamine õnnestus. Sellel teatel on ka “OK” nupp.
-Töötaja vajutab “OK” nuppu.
-Eeldatav vahetulemus: Naasetakse avalehele.
-Eeldatav lõpptulemus:
+4. Töötaja vajutab nuppu “Kinnita”.
+
+ Eeldatav vahetulemus: Süsteem kontrollib, kas sellise isikukoodiga inimene leidub andmebaasis. Kuna sellist isikut ei leidu, luuakse andmebaasi unikaalse ID’ga (11) kirje, mis sisaldab Testi Keissu andmeid. Töötajale kuvatakse aken, mis annab talle teada, et süsteem on kaardi omistamiseks valmis.
+
+5. Töötaja salvestab selle unikaalse ID (11) omistamata kliendikaardile.
+ 
+ Eeldatav vahetulemus: Kliendikaardiga on nüüd seotud Testi Keissu andmetega vastav andmebaasi kirje ID (11). Töötajale kuvatakse teade, mis annab talle teada, et info salvestamine õnnestus. Sellel teatel on ka “OK” nupp.
+
+6. Töötaja vajutab “OK” nuppu.
+
+ Eeldatav vahetulemus: Naasetakse avalehele.
+
+####Eeldatav lõpptulemus:
+
 Andmebaasis on kirje:
+
 ID - 11
+
 Eesnimi - Testi
+
 Perenimi - Keissu
+
 e-mail - testi.keissu@tarkvaratehnika.lv
+
 Krediitkaart - 0000 0000 0000 0001
+
 Tühjale kliendikaardile on salvestatud antud kirje ID (11).
