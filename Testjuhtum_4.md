@@ -4,7 +4,7 @@
 
 TC_4
 
-####Seonduv(ad) nõue (nõuded):
+####Seonduvad nõuded:
 
 E19 - Püsikliendikaardi väljastamine
 
@@ -16,7 +16,7 @@ J5 - Rahvusvaheline kliendikaart.
 
 ####Sisendid, mida testitava funktsionaalsuse verifitseerimisel kasutatakse.
 
-Vahetuse vanema või ettekandja kasutajatunnus “RoyalButler63” ja salasõna “AW2^9\T&43$u4Yy”.
+Vahetuse vanema/ettekandja kasutajatunnus “RoyalButler63” ja salasõna “AW2^9\T&43$u4Yy”.
 
 Isik, kes pole varem registreeritud püsikliendiks. Olgu tema nimi Testi Keissu, tema e-mail testi.keissu@tarkvaratehnika.lv ning tema krediitkaardi (VISA) number 0000 0000 0000 0001.
 
