@@ -14,7 +14,7 @@ J20 - Lukus kontot saab avada parooliga
 
 ####Sisendid, mida testitava funktsionaalsuse verifitseerimisel kasutatakse.
 
-* Laotöötaja konto nimi on “Laotöötaja13” ja parool “TestLaoMees”.
+* Laotöötaja konto nimi on “Laotöötaja13” ja parool “TestLaoMee$”.
 * Lattu sisestatavad tooted:
   - Tootegrupp: JÄOK, nimi: Coca-Cola$, tootekood: 5384923, vaikehind: 30 €, ühik:0,5l, hind Eestis: 20€
   - Tootegrupp: JÄOK, nimi: Coca-Cola$, tootekood: 5384923, vaikehind: 30 €, ühik:0,5l, hind Eestis: 20€
