@@ -35,6 +35,7 @@ J20 - Lukus kontot saab avada parooliga
  Eeldatav vahetulemus: Sisendiväljad on täidetud vastavalt eelmainitud andmetele.
 
 4. Isik vajutab nuppu “Kinnita”.
+
  Eeldatav vahetulemus: Aken sulgub ning kuvatakse teade, et toode on lisatud.
 
 5. Kasutaja vajutab nuppu “OK”.
