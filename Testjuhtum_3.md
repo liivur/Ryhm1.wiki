@@ -14,19 +14,26 @@ J20 - Lukus kontot saab avada parooliga
 
 ####Sisendid, mida testitava funktsionaalsuse verifitseerimisel kasutatakse.
 
-Laotöötaja konto nimi on “Laotöötaja13” ja parool “TestLaoMees”.
-Lattu sisestatavad tooted:
-Tootegrupp: JÄOK, nimi: Coca-Cola$, tootekood: 5384923, vaikehind: 30 €, ühik:0,5l, hind Eestis: 20€
-Tootegrupp: JÄOK, nimi: Coca-Cola$, tootekood: 5384923, vaikehind: 30 €, ühik:0,5l, hind Eestis: 20€
-Tootegrupp: PIZZA, nimi: Ristorante, tootekood: 5490343, vaikehind 65 €, ühik: 1 tükk
-Sammud, mida verifitseerimise protsessis läbitakse.
-Süsteemist on välja logitud. Isik logib sisse süsteemi kasutajatunnusega “Laotöötaja13” ning salasõnaga “TestLaoMee$”. 
-Eeldatav vahetulemus: avaneb süsteemi administreerimisliides, milles on olemas nupp “Lisa toode”.
-Isik vajutab nuppu “Lisa toode”.
-Eeldatav vahetulemus: Ekraanil avaneb aken väljadega toote nime, tootekoodi, vaikehinna, ühiku ning tootegrupi lisamiseks (tootegrupi saab valida olemasolevate gruppide nimekirjast). Andmete sisestamise lahtrite kõrval on eraldi välja, kuhu kasutaja saab lisada riigisiseseid hindu. Välja kõrval on vastav riigilipp.
-Isik  lisab sisendikastidesse tootegrupp: [JÄOK], nimi: [Coca-Cola$], tootekood: [5384923], vaikehind: [30 €], ühik: [0,5l] ja riigisiseseks hinnaks eestis: [20 €].
-Eeldatav vahetulemus: Sisendiväljad on täidetud vastavalt eelmainitud andmetele.
-Isik vajutab nuppu “Kinnita”.
+* Laotöötaja konto nimi on “Laotöötaja13” ja parool “TestLaoMees”.
+* Lattu sisestatavad tooted:
+  - Tootegrupp: JÄOK, nimi: Coca-Cola$, tootekood: 5384923, vaikehind: 30 €, ühik:0,5l, hind Eestis: 20€
+  - Tootegrupp: JÄOK, nimi: Coca-Cola$, tootekood: 5384923, vaikehind: 30 €, ühik:0,5l, hind Eestis: 20€
+  - Tootegrupp: PIZZA, nimi: Ristorante, tootekood: 5490343, vaikehind 65 €, ühik: 1 tükk
+
+####Sammud, mida verifitseerimise protsessis läbitakse.
+
+1. Süsteemist on välja logitud. Isik logib sisse süsteemi kasutajatunnusega “Laotöötaja13” ning salasõnaga “TestLaoMee$”. 
+
+ Eeldatav vahetulemus: avaneb süsteemi administreerimisliides, milles on olemas nupp “Lisa toode”.
+
+2. Isik vajutab nuppu “Lisa toode”.
+
+ Eeldatav vahetulemus: Ekraanil avaneb aken väljadega toote nime, tootekoodi, vaikehinna, ühiku ning tootegrupi lisamiseks (tootegrupi saab valida olemasolevate gruppide nimekirjast). Andmete sisestamise lahtrite kõrval on eraldi välja, kuhu kasutaja saab lisada riigisiseseid hindu. Välja kõrval on vastav riigilipp.
+
+3. Isik  lisab sisendikastidesse tootegrupp: [JÄOK], nimi: [Coca-Cola$], tootekood: [5384923], vaikehind: [30 €], ühik: [0,5l] ja riigisiseseks hinnaks eestis: [20 €].
+ Eeldatav vahetulemus: Sisendiväljad on täidetud vastavalt eelmainitud andmetele.
+
+4. Isik vajutab nuppu “Kinnita”.
 Eeldatav vahetulemus: Aken sulgub ning kuvatakse teade, et toode on lisatud.
 Kasutaja vajutab nuppu “OK”.
     Eeldatav vahetulemus: Teade sulgub ning kasutaja viiakse tagasi süsteemi administreerimisliidesesse.
