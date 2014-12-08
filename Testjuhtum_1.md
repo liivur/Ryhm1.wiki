@@ -58,7 +58,7 @@ Eeldame, et tellimuse limiit on 90 €.
 
  Eeldatav vahetulemus: Ekraanil avaneb aken tellimuse ID-ga ning sisendikast, mille all on toodud nimekiri toodetest ning mille kõrval on nupp “Lisa tellimusele”.
 
-3. Isik  lisab sisendikasti  [MAIUS SREKCINS] ja koguseks [2]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu autocomplete abi.
+3. Isik  lisab sisendikasti  [MAIUS SREKCINS] ja koguseks [2]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu _autocomplete_ abi.
 
  Eeldatav vahetulemus: otsingukastis on nimi MAIUS SREKCINS ning kogus [2].
 
@@ -66,7 +66,7 @@ Eeldame, et tellimuse limiit on 90 €.
 
  Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus MAIUS SREKCINS, 2, 10 €.
 
-5. Isik  lisab sisendikasti  [MINERAALVESI AKSRÄV] ja koguseks [1]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu autocomplete abi.
+5. Isik  lisab sisendikasti  [MINERAALVESI AKSRÄV] ja koguseks [1]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu _autocomplete_ abi.
 
  Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus MINERAALVESI AKSRÄV, 1, 10 €.
 
@@ -82,11 +82,11 @@ Eeldame, et tellimuse limiit on 90 €.
 
  Eeldatav vahetulemus: Ekraanil avaneb aken tellimuse ID-ga ning sisendikast, mille all on toodud nimekiri toodetest ning mille kõrval on nupp “Lisa tellimusele”.
 
-9. Isik  lisab sisendikasti  [PIZZA ETNAROTSIR] ja koguseks [1]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu autocomplete abi.
+9. Isik  lisab sisendikasti  [PIZZA ETNAROTSIR] ja koguseks [1]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu _autocomplete_ abi.
 
  Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus PIZZA ETNAROTSIR, 1, 65 €.
 
-10. Isik  lisab sisendikasti  [JOOK ALOC-ACOC] ja koguseks [1]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu autocomplete abi.
+10. Isik  lisab sisendikasti  [JOOK ALOC-ACOC] ja koguseks [1]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu _autocomplete_ abi.
 
  Eeldatav vahetulemus: avaneb pop-up aken, mis teavitab isikut tellimuse limiit 90 € on ületamisel. Valida on kahe nupu vahel “Jaga tellimus pooleks” või “Tellija on püsiklient/krediitkaardi omanik” .
 
