@@ -57,14 +57,14 @@ Andmebaasis on 10 püsikliendi kirjet, mitte ühegil neist pole ID’ks 11.
 
 Andmebaasis on kirje:
 
-ID - 11
+`ID - 11`
 
-Eesnimi - Testi
+`Eesnimi - Testi`
 
-Perenimi - Keissu
+`Perenimi - Keissu`
 
-e-mail - testi.keissu@tarkvaratehnika.lv
+`e-mail - testi.keissu@tarkvaratehnika.lv`
 
-Krediitkaart - 0000 0000 0000 0001
+`Krediitkaart - 0000 0000 0000 0001`
 
-Tühjale kliendikaardile on salvestatud antud kirje ID (11).
+`Tühjale kliendikaardile on salvestatud antud kirje ID (11).`
