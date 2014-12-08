@@ -34,7 +34,7 @@ E5 - Otsingu _autocomplete_
 
 ####Sisendid, mida testitava funktsionaalsuse verifitseerimisel kasutatakse.
 
-* Vahetuse vanema või ettekandja kasutajatunnus “RoyalButler63” ja salasõna “AW2^9\T&43$u4Yy”.
+* Vahetuse vanema/ettekandja kasutajatunnus “RoyalButler63” ja salasõna “AW2^9\T&43$u4Yy”.
 
 * Tellimusse sisestatavad tooted:
 
