@@ -4,7 +4,7 @@
  
 TC_2
 
-####Seonduv(ad) nõue (nõuded):
+####Seonduvad nõuded:
 
 E2 - Tellimuse sisestamine süsteemi
 
