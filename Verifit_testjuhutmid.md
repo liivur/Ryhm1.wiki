@@ -10,6 +10,10 @@ Loome vähemalt 5 testjuhtumit (test cases) funktsionaalsuste verifitseerimiseks
 
 Võime algseid nõudeid ka täpsustada või modifitseerida.
 
+_**Sõnad "tellimus" ning "arve" on erineva tähendusega. Tellimuse sulgemisel teeb süsteem tellimusest arve.**_
+
+_**Sõnad "kasutaja", "isik" ning "teenindaja" on sama tähendusega.**_
+
 * [**Testjuhtum nr. 1 `(TC1)`**](https://github.com/liivur/Ryhm1/wiki/Testjuhtum_1)
 * [**Testjuhtum nr. 2 `(TC2)`**](https://github.com/liivur/Ryhm1/wiki/Testjuhtum_2)
 * [**Testjuhtum nr. 3 `(TC3)`**](https://github.com/liivur/Ryhm1/wiki/Testjuhtum_3)
