@@ -60,42 +60,43 @@ Eeldame, et tellimuse limiit on 90 €.
 
 3. Isik  lisab sisendikasti  [MAIUS SREKCINS] ja koguseks [2]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu autocomplete abi.
 
-Eeldatav vahetulemus: otsingukastis on nimi MAIUS SREKCINS ning kogus [2].
+ Eeldatav vahetulemus: otsingukastis on nimi MAIUS SREKCINS ning kogus [2].
 
 4. Isik vajutab nuppu “Lisa tellimusele” .
 
-Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus MAIUS SREKCINS, 2, 10 €.
+ Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus MAIUS SREKCINS, 2, 10 €.
 
 5. Isik  lisab sisendikasti  [MINERAALVESI AKSRÄV] ja koguseks [1]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu autocomplete abi.
 
-Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus MINERAALVESI AKSRÄV, 1, 10 €.
+ Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus MINERAALVESI AKSRÄV, 1, 10 €.
 
 6. Isik vajutab nupule “Jäta tellimus avatuks”.
 
-Eeldatav vahetulemus: Sulgub otsingukasti vaade. Avaneb esialgne kassasüsteemi kasutajaliides, milles on olemas nupp “Uus tellimus”, kuid on olemas ka nupp “Redigeeri avatud tellimusi”.
+ Eeldatav vahetulemus: Sulgub otsingukasti vaade. Avaneb esialgne kassasüsteemi kasutajaliides, milles on olemas nupp “Uus tellimus”, kuid on olemas ka nupp “Redigeeri avatud tellimusi”.
 
 7. Isik vajutab nupule “Redigeeri avatud tellimusi”.
 
-Eeldatav vahetulemus: Avaneb vaade, kus süsteem kuvab tellimused (tabelina). 
+ Eeldatav vahetulemus: Avaneb vaade, kus süsteem kuvab tellimused (tabelina). 
 
 8. Isik vajutab tellimusele, mis loodi punktis 2.
 
-Eeldatav vahetulemus: Ekraanil avaneb aken tellimuse ID-ga ning sisendikast, mille all on toodud nimekiri toodetest ning mille kõrval on nupp “Lisa tellimusele”.
+ Eeldatav vahetulemus: Ekraanil avaneb aken tellimuse ID-ga ning sisendikast, mille all on toodud nimekiri toodetest ning mille kõrval on nupp “Lisa tellimusele”.
 
 9. Isik  lisab sisendikasti  [PIZZA ETNAROTSIR] ja koguseks [1]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu autocomplete abi.
 
-Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus PIZZA ETNAROTSIR, 1, 65 €.
+ Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus PIZZA ETNAROTSIR, 1, 65 €.
 
 10. Isik  lisab sisendikasti  [JOOK ALOC-ACOC] ja koguseks [1]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu autocomplete abi.
 
-Eeldatav vahetulemus: avaneb pop-up aken, mis teavitab isikut tellimuse limiit 90 € on ületamisel. Valida on kahe nupu vahel “Jaga tellimus pooleks” või “Tellija on püsiklient/krediitkaardi omanik” .
+ Eeldatav vahetulemus: avaneb pop-up aken, mis teavitab isikut tellimuse limiit 90 € on ületamisel. Valida on kahe nupu vahel “Jaga tellimus pooleks” või “Tellija on püsiklient/krediitkaardi omanik” .
 
 11. Kuna testimine tellimuse poolitamist allpool, siis isik valib “Tellija on püsiklient/krediitkaardi omanik”.
-Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandusJOOK ALOC-ACOC, 1, 30 €.
+
+ Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandusJOOK ALOC-ACOC, 1, 30 €.
 
 12. Isik vajutab nupule “Jäta tellimus avatuks”.
 
-Eeldatav vahetulemus: Sulgub otsingukasti vaade. Avaneb esialgne kassasüsteemi kasutajaliides, milles on olemas nupp “Uus tellimus”, kuid on olemas ka nupp “Redigeeri avatud tellimusi”.
+ Eeldatav vahetulemus: Sulgub otsingukasti vaade. Avaneb esialgne kassasüsteemi kasutajaliides, milles on olemas nupp “Uus tellimus”, kuid on olemas ka nupp “Redigeeri avatud tellimusi”.
 
 ####Eeldatav lõpptulemus
 
