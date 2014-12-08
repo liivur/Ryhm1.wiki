@@ -92,7 +92,7 @@ Eeldame, et tellimuse limiit on 90 €.
 
 11. Kuna testimine tellimuse poolitamist allpool, siis isik valib “Tellija on püsiklient/krediitkaardi omanik”.
 
- Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandusJOOK ALOC-ACOC, 1, 30 €.
+ Eeldatav vahetulemus: otsingukast on taas tühi. Antud tellimuse tabelisse lisandus JOOK ALOC-ACOC, 1, 30 €.
 
 12. Isik vajutab nupule “Jäta tellimus avatuks”.
 
