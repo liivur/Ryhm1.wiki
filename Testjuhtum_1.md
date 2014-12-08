@@ -52,11 +52,11 @@ Eeldame, et tellimuse limiit on 90 €.
 
 1. Süsteemist on välja logitud. Isik logib sisse süsteemi kasutajatunnusega “RoyalButler63” ning salasõnaga “AW2^9\T&43$u4Yy”. 
 
-Eeldatav vahetulemus: avaneb kassasüsteemi kasutajaliides, milles on olemas nupp “Uus tellimus”.
+ Eeldatav vahetulemus: avaneb kassasüsteemi kasutajaliides, milles on olemas nupp “Uus tellimus”.
 
 2. Isik vajutab nuppu “Uus tellimus”.
 
-Eeldatav vahetulemus: Ekraanil avaneb aken tellimuse ID-ga ning sisendikast, mille all on toodud nimekiri toodetest ning mille kõrval on nupp “Lisa tellimusele”.
+ Eeldatav vahetulemus: Ekraanil avaneb aken tellimuse ID-ga ning sisendikast, mille all on toodud nimekiri toodetest ning mille kõrval on nupp “Lisa tellimusele”.
 
 3. Isik  lisab sisendikasti  [MAIUS SREKCINS] ja koguseks [2]. Lisamisel võib kasutada sisendikasti trükkimist või toote otsimist müügil olevatest toodete nimekirjast valimist või otsingu autocomplete abi.
 
