@@ -70,7 +70,7 @@ J3 - Kinkekaartidega tasumine
 
 7. Teenindaja vajutab nuppu “Kaardimakse”.
    
-Eeldatav vahetulemus: avaneb aken, mis näitab, et oodatakse kaardimakse teostamist.
+ Eeldatav vahetulemus: avaneb aken, mis näitab, et oodatakse kaardimakse teostamist.
 
 8. Teenindaja võtab kliendi pangakaarti ning asetab selle masinasse. Klient sisestab PIN-koodi 6734. 
 
