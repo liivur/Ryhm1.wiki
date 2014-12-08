@@ -38,13 +38,13 @@ E5 - Otsingu _autocomplete_
 
 * Tellimusse sisestatavad tooted:
 
-  - JOOK ALOC-ACOC,  hind 30 € koguse 0,5 liitrit kohta
+  - JOOK ALOC-ACOC,  hind 30 € koguse 1tk = 0,5 liitrit kohta
 
   - MAIUS SREKCINS, hind 5 € koguse 1 batooni kohta
 
   - PIZZA ETNAROTSIR, hind 65 € koguse 1 tükk kohta
 
-  - MINERAALVESI AKSRÄV, hind 10 € koguse 0,5 liitrit kohta
+  - MINERAALVESI AKSRÄV, hind 10 € koguse 1tk = 0,5 liitrit kohta
 
 ####Sammud, mida verifitseerimise protsessis läbitakse.
 
