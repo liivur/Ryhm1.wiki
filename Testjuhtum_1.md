@@ -30,7 +30,7 @@ E4 -  Toodete lisamisel otsimine
 
 J20 - Lukus kontot saab avada parooliga
 
-E5 - Otsingu autocomplete
+E5 - Otsingu _autocomplete_
 
 ####Sisendid, mida testitava funktsionaalsuse verifitseerimisel kasutatakse.
 
