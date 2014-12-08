@@ -4,7 +4,7 @@
 
 TC_5
 
-####Seonduv(ad) nõue (nõuded)
+####Seonduvad nõuded:
 
 E2 - Tellimuse sisetamine süsteemi
 
@@ -26,7 +26,7 @@ J3 - Kinkekaartidega tasumine
 
 ####Sisendid, mida testitava funktsionaalsuse verifitseerimisel kasutatakse.
 
-* Vahetuse vanema või ettekandja kasutajatunnus “RoyalButler63” ja salasõna “AW2^9\T&43$u4Yy”.
+* Vahetuse vanema/ettekandja kasutajatunnus “RoyalButler63” ja salasõna “AW2^9\T&43$u4Yy”.
 
 * Eksisteerib tellimus, mille ID on 45 ning milles on järgnevad tooted:
 
