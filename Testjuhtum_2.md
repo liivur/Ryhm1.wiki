@@ -22,7 +22,7 @@ V3 - Tellimuse redigeerimine
 
 ####Sisendid, mida testitava funktsionaalsuse verifitseerimisel kasutatakse.
 
-* Vahetuse vanema või ettekandja kasutajatunnus “RoyalButler63” ja salasõna “AW2^9\T&43$u4Yy”.
+* Vahetuse vanema/ettekandja kasutajatunnus “RoyalButler63” ja salasõna “AW2^9\T&43$u4Yy”.
 Kasutajatunnuse “RoyalButler63” ID, mis on 1.
 
 * Lahti olev tellimus, kuhu on lisatud vähemalt üks toode. Juhul, kui on lisatud täpselt üks toode, peab selle toote kogus olema rohkem kui 1.
