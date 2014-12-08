@@ -4,7 +4,7 @@
 
 TC_3
 
-####Seonduv(ad) nõue (nõuded)
+####Seonduvad nõuded
 
 J17 - Uue toote lisamine lattu
 
