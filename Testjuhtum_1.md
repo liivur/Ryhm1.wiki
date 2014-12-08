@@ -1,9 +1,11 @@
-####Testjuhtum 1. Uue tellimuse loomine ja redigeerimine
+###Testjuhtum 1. Uue tellimuse loomine ja redigeerimine
 
 **Testjuhtumi ID: **
+
 TC_1
 
 **Seonduv(ad) nõue (nõuded):**  
+
 E1 - Sisse- ja väljalogimine
 
 E2 - Tellimuse sisestamine süsteemi
