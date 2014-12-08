@@ -29,8 +29,7 @@ Kasutajatunnuse “RoyalButler63” ID, mis on 1.
 
 * Antud testis on tegu järgmise tellimusega:
 
-ID - 1, ettekandja ID - 1
-
+  - ID - 1, ettekandja ID - 1
   - Toode #1 : JOOK ALOC-ACOC - kogus 2tk
   - Toode #2 : MAIUS SREKCINS kogus 1tk
 
