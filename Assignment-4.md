@@ -10,7 +10,7 @@ Joonis 1
 ![](https://raw.githubusercontent.com/liivur/Ryhm1/master/wiki%20pildifaile/1.1.PNG)
 
 Joonis 2
-![](http://kodu.ut.ee/~erik2910/multimeedia/1.2.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/1.2.PNG)
 
 --------------------------------------------------------------------------------------------------------------
 > Name a method, where a breakpoint will stop the application execution right after pressing the "Confirm" button (during confirming the order). 
