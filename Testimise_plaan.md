@@ -2,7 +2,7 @@
 
 Lõime verifitseerimiseks testimise plaani "Koduülesanne nr. 1" saadud funktsionaalsete nõuete põhjal. Kasutame _Google spreadsheet_ ‘i projektiplaani arendusena:
 
-**Testimise plaan arvutustabelina [kättesaadav siit](https://github.com/liivur/Ryhm1/blob/master/Testimise%20plaan.xlsx)**.
+**Testimise plaan arvutustabelina [kättesaadav siit](https://github.com/liivur/Ryhm1/blob/master/Testimise%20plaan.xlsx?raw=true)**.
 
 Vastavalt ülesandele valime vähemalt 50 funktsionaalset nõuet antud ülesande jaoks. Testimise plaani arvutustabelis on vastavalt ülesande korraldusele järgnev sisu:
 
