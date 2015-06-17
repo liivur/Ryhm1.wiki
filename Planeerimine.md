@@ -38,6 +38,4 @@ Tabeli vasakult teises veerus on viited Wikis toodud funktsionaaalsetele nõuete
 Järgmistes veergudes on toodud ülesande kirjeldus, ajakulu tundides ning värvi abil tähistatud rühmaliige, kes ülesande lahendab.
 ### Lehekülg "Kokkuvõte"
 Antud lehekülg lisaselgitusi ei vaja.
-### Link _Google_'i arvutustabelile: [siin](https://docs.google.com/spreadsheets/d/1Q43L5bHy7IPAFu8hUwzmuefrTUTwWesTKdUnJzsiLrM/edit#gid=1272049360).
-
-### Tõrgete korral on võimalik vaadata pdf kujul eelnevat: [siin](https://app.box.com/s/06z4dugl21kle5c9dgui).
+### Link arvutustabelile: [siin](https://github.com/liivur/Ryhm1/blob/master/Planeerimine.xlsx?raw=true).
