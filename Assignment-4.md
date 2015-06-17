@@ -20,7 +20,7 @@ Joonis 2
 Vastuseks sobib paketis `ee.ut.math.tvt.salessystem.ui.tabs` olev meetod _submitPurchaseButtonClicked()_ (Joonis 3).
 
 Joonis 3
-![](http://kodu.ut.ee/~erik2910/multimeedia/2.1.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/2.1.PNG)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -31,7 +31,7 @@ _**3. Loetleda klassi "java.awt.Container" alamklasse, millel regulaarselt kutsu
 Seekord käis _doLayout()_ ' ile _breakpoint_ ' i seadmine Container.class kaudu [Abiviide](http://www.vogella.com/tutorials/EclipseDebugging/article.html#advanced_class) (Joonis 4).
 
 Joonis 4
-![](http://kodu.ut.ee/~erik2910/multimeedia/3.1.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/3.1.PNG)
 
 
 
@@ -39,19 +39,19 @@ Sammude kaupa läbides näitas _debugger_ erinevaid alamklasse ilmumas (Joonised
 
 
 Joonis 5
-![](http://kodu.ut.ee/~erik2910/multimeedia/3.2.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/3.2.PNG)
 
 
 Joonis 6
-![](http://kodu.ut.ee/~erik2910/multimeedia/3.3.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/3.3.PNG)
 
 
 Joonis 7
-![](http://kodu.ut.ee/~erik2910/multimeedia/3.4.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/3.4.PNG)
 
 
 Joonis 8
-![](http://kodu.ut.ee/~erik2910/multimeedia/3.5.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/3.5.PNG)
 
 
 Seega eelneva tegevuse põhjal saame anda **umbes** loetelu nõutud klassidest:
@@ -65,11 +65,11 @@ _**4. Mitu korda kasutatakse konstruktorit "new String()" (argumentideta) klassi
 Otsisin _Outline_ ' ist jälle õige klassi (Joonis 9), siis sealt argumentideta String konstruktori, seadsin _breakpoint_ ' i (Joonis 10). Pärast "New purchase" nupu vajutamist antud konstruktorit ei kasutatagi ehk **0 korda** kasutatakse seda.
 
 Joonis 9
-![](http://kodu.ut.ee/~erik2910/multimeedia/4.1.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/4.1.PNG)
 
 
 Joonis 10
-![](http://kodu.ut.ee/~erik2910/multimeedia/4.2.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/4.2.PNG)
 
 --------------------------------------------------------------------------------------------------------------
 > How many times the constructor new JPanel() (without argument) in the class javax.swing.JPanel is used after pressing the New purchase button.
@@ -80,8 +80,8 @@ Mitte ühtegi korda ehk **0 korda** kasutatakse antud konstruktorit pärast "New
 
 
 Joonis 11
-![](http://kodu.ut.ee/~erik2910/multimeedia/5.1.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/5.1.PNG)
 
 
 Joonis 12
-![](http://kodu.ut.ee/~erik2910/multimeedia/5.2.PNG)
+![](https://github.com/liivur/Ryhm1/raw/master/wiki%20pildifaile/5.2.PNG)
