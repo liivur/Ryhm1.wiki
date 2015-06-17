@@ -7,7 +7,7 @@ _**1. Nimetada vähemalt üks meetod, millesse "breakpoint"-i lisamine lõpetab 
 Kui panime _breakpoint_ ' i meetodile _newPurchaseButtonClicked()_ (Joonis 1), siis oli antud nõue täidetud. Programmi uurimisel _debugger_ ' iga selgus ka, et näiteks pannes eelpoolmainitud meetodis asuvale _startNewSale()_ ' ile (Joonis 2) _breakpoint_ ' i, on taas nõutud tulemus olemas. Mõlemad mainitud asukohad on leitavad paketis `ee.ut.math.tvt.salessystem.ui.tabs`.
 
 Joonis 1
-![](http://kodu.ut.ee/~erik2910/multimeedia/1.1.PNG)
+![](https://raw.githubusercontent.com/liivur/Ryhm1/master/wiki%20pildifaile/1.1.PNG)
 
 Joonis 2
 ![](http://kodu.ut.ee/~erik2910/multimeedia/1.2.PNG)
